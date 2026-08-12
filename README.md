@@ -22,7 +22,7 @@ A desktop Java application for managing a computer accessories retailer, coverin
 
 1. Clone the repository:
    ```
-   git clone https://github.com/YOURUSERNAME/computer-accessories-shop.git
+   git clone https://github.com/samayp-c/computer-accessories-shop.git
    ```
 2. Compile the source files:
    ```
